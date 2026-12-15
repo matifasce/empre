@@ -783,3 +783,158 @@ footer .highlight {
     color: var(--text);
     font-weight: 600;
 }
+/* ==========================
+   SERVICIO TÉCNICO DE PC
+========================== */
+.pc-service-section {
+    background: var(--secondary);
+    position: relative;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.pc-header {
+    text-align: center;
+}
+
+.pc-badge {
+    display: inline-block;
+    background: rgba(16, 185, 129, 0.12);
+    border: 1px solid rgba(16, 185, 129, 0.45);
+    color: var(--accent);
+    padding: 6px 18px;
+    border-radius: 50px;
+    font-size: 0.82rem;
+    font-weight: 700;
+    letter-spacing: 0.8px;
+    text-transform: uppercase;
+    margin-bottom: 18px;
+}
+
+.pc-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 28px;
+    margin-bottom: 35px;
+}
+
+.pc-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 22px;
+    padding: 32px 28px;
+    transition: all 0.3s ease;
+}
+
+.pc-card:hover {
+    border-color: rgba(16, 185, 129, 0.5);
+    transform: translateY(-4px);
+    box-shadow: 0 10px 30px rgba(16, 185, 129, 0.12);
+}
+
+.pc-card-header {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 22px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.pc-card-icon {
+    font-size: 1.6rem;
+    background: rgba(16, 185, 129, 0.12);
+    padding: 10px 12px;
+    border-radius: 12px;
+    line-height: 1;
+}
+
+.pc-card-header h3 {
+    font-size: 1.25rem;
+    color: var(--text);
+}
+
+.pc-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.pc-list li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--text-muted);
+    font-size: 0.96rem;
+    line-height: 1.45;
+}
+
+.pc-list .check {
+    color: var(--accent);
+    font-weight: 700;
+    background: rgba(16, 185, 129, 0.14);
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.82rem;
+    flex-shrink: 0;
+}
+
+.pc-cta-box {
+    background: linear-gradient(135deg, rgba(17, 29, 56, 0.95), rgba(11, 19, 43, 0.95));
+    border: 1px solid rgba(16, 185, 129, 0.35);
+    border-radius: 20px;
+    padding: 28px 32px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
+    flex-wrap: wrap;
+}
+
+.pc-cta-info strong {
+    display: block;
+    font-size: 1.15rem;
+    color: var(--text);
+    margin-bottom: 4px;
+}
+
+.pc-cta-info span {
+    color: var(--text-muted);
+    font-size: 0.92rem;
+}
+
+.btn-pc {
+    background: var(--accent);
+    color: #050814;
+    text-decoration: none;
+    padding: 14px 30px;
+    border-radius: 50px;
+    font-weight: 700;
+    font-size: 0.95rem;
+    box-shadow: 0 0 20px rgba(16, 185, 129, 0.35);
+    transition: all 0.3s ease;
+    white-space: nowrap;
+}
+
+.btn-pc:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0 30px rgba(16, 185, 129, 0.65);
+    filter: brightness(1.06);
+}
+
+@media (max-width: 768px) {
+    .pc-cta-box {
+        flex-direction: column;
+        text-align: center;
+    }
+    .btn-pc {
+        width: 100%;
+        text-align: center;
+    }
+}
+
